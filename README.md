@@ -2,6 +2,7 @@
 
 💻 Computer Science student at FAM (Faculdade de Americana) and IT Assistant, from Americana, SP — Brazil.
 🚗 Into automotive electronics, ECU tuning and building software for my own car.
+🗄️ I have experience with Oracle databases, writing and optimizing SQL queries.
 🌙 N I G H T &nbsp; D R I V E S
 
 <div align="center">
